@@ -21,3 +21,7 @@ Welcome to the ML-with-heart wiki!
 4. chest_pain_type; 1,2,3,4
 5. fasting_blood_sugar_gt_120_mg_per_dl
 6. sex; 0:Female, 1:Male
+
+## Models
+* First fit the train data and try to split the dataset into train and test dataset.
+* Use cross-validation to test the train-test split randomly, and next check on the test data values.
