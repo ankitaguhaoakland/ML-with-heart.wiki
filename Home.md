@@ -27,7 +27,7 @@ Welcome to the ML-with-heart wiki!
 * Use cross-validation to test the train-test split randomly, and next check on the test data values.
 
 ## Models Used and Ran Successfuly so far:
-1. Logistic Regression
+**1. Logistic Regression**
 - Feature Selection and Cross Validation
 - 10 Fold Cross Validation
 - Grid Search and Cross Validation
