@@ -25,3 +25,9 @@ Welcome to the ML-with-heart wiki!
 ## Models
 * First fit the train data and try to split the dataset into train and test dataset.
 * Use cross-validation to test the train-test split randomly, and next check on the test data values.
+
+## Models Used and Ran Successfuly so far:
+* Logistic Regression
+- Feature Selection and Cross Validation
+- 10 Fold Cross Validation
+- Grid Search and Cross Validation
